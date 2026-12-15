@@ -213,15 +213,15 @@ footer .fm{display:flex;gap:22px;flex-wrap:wrap;max-width:calc(100% - 300px)}
 </div></section>
 
 <section id="domain"><div class="wrap">
-  <div class="sec-head"><div class="micro">Domain / 站点与域名</div><h2>maaxwellstudio.com</h2><p>域名已注册 10 年期，@ 与 www 两条 CNAME 已改指 GitHub Pages；品牌站已在该自定义域名上发布，HTTPS 证书由托管方签发中。</p></div>
+  <div class="sec-head"><div class="micro">Domain / 站点与域名</div><h2>maaxwellstudio.com</h2><p>域名已注册 10 年期，@ 与 www 两条 CNAME 已改指 GitHub Pages；品牌站已在该自定义域名上发布，HTTPS 证书已签发并开启强制 HTTPS。</p></div>
   <div class="domain">
     <div class="card"><div class="body">
       <div class="en">OFFICIAL DOMAIN</div><div class="big">maaxwellstudio.com</div>
       <div class="kv">注册：<b>2026-12-15</b> · 到期 <b>2036-12-15</b> · 状态 normal · 实名审核通过</div>
       <div class="kv">解析：<b>@ 与 www 两条 CNAME 已改指并生效</b>（TTL 600，权威回读通过）</div>
       <div class="kv">托管：<b>GitHub Pages</b> — crz101.github.io，仓库内置 CNAME 声明 maaxwellstudio.com</div>
-      <div class="kv">站点状态：<b>built</b> · HTTP 200 · www 301 → 主域 · 静态资源 200/206</div>
-      <div class="kv">HTTPS：<b>证书签发中</b> — 证书就绪后可开启强制 HTTPS</div>
+      <div class="kv">站点状态：<b>built</b> · HTTPS 200 · HTTP 301 → HTTPS · www 301 → 主域 · 静态资源 200/206</div>
+      <div class="kv">HTTPS：<b>证书已签发</b> · Enforce HTTPS 已开启 · TLS 校验通过（ssl_verify_result=0）</div>
       <div class="kv">备案：<b>无进行中的备案订单</b>（大陆节点承载前需完成 ICP 备案）</div>
     </div></div>
     <div class="card"><div class="body">
@@ -234,7 +234,7 @@ footer .fm{display:flex;gap:22px;flex-wrap:wrap;max-width:calc(100% - 300px)}
         <b>写入端</b> aliyun-domain MCP（预览＋二次确认）<br>
         <b>验证</b>　 dns_list 回读 · nslookup 解析至 185.199.108/109/110/111.153<br>
         <b>文件校验</b> 8 个站点文件与本地逐字节一致<br>
-        <b>说明</b>　 配置回读 ≠ 全网生效；HTTPS 证书与大陆访问速度取决于托管方与后续备案
+        <b>说明</b>　 配置回读 ≠ 全网生效；证书签发通过移除并重新添加自定义域名触发，大陆访问速度取决于后续备案
       </div>
       <div class="kv" style="margin-top:12px">域名侧配置不改动云端 chapters.json；品牌规范与交付口径保持一致。</div>
     </div></div>
